@@ -80,4 +80,37 @@
 ![Captura de pantalla 2026-12-02 204656.png](fotos/Captura%20de%20pantalla%202026-12-02%20204656.png)
 
 ### 3 unidades
-![Captura de pantalla 2026-12
+![Captura de pantalla 2026-12-02 204714.png](fotos/Captura%20de%20pantalla%202026-12-02%20204714.png)
+
+### Informe de existencias agrupado por ubicación
+![Captura de pantalla 2026-12-02 204728.png](fotos/Captura%20de%20pantalla%202026-12-02%20204728.png)
+
+---
+
+## 6. Ejercicio 6
+
+### Lista de variantes
+![Captura de pantalla 2026-12-02 210157.png](fotos/Captura%20de%20pantalla%202026-12-02%20210157.png)
+
+### Capturas del atributo
+![Captura de pantalla 2026-12-02 210208.png](fotos/Captura%20de%20pantalla%202026-12-02%20210208.png)
+
+### Presupuesto con las dos líneas y sus precios
+![Captura de pantalla 2026-12-02 210750.png](fotos/Captura%20de%20pantalla%202026-12-02%20210750.png)
+
+---
+
+## 7. Incidencias
+
+### 8. Incidencias
+
+| Fecha | Síntoma | Causa | Solución |
+| :--- | :--- | :--- | :--- |
+| 02/12/2026 | No conseguía filtrar por número de serie | No encontraba dónde era | Ir a la pestaña de número de serie y lotes y filtrar por ahí |
+| 02/12/2026 | No poder acceder a la base de datos | Me olvidé de la contraseña | Entrar a pgAdmin y modificar la contraseña en la base de datos |
+
+---
+
+## 9. Declaración de uso de IA
+
+> Para lo único que he recurrido a la IA fue para encontrar dónde filtrar por número de serie (sigo dudando de que esté bien)
